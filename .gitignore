@@ -1,0 +1,18 @@
+# NE JAMAIS committer de données réelles : ces fichiers contiennent des mots de passe en clair.
+*.csv
+!_sample_fake.csv          # sauf le faux fichier de test (aucune donnée réelle)
+
+bitwarden*.json
+*_item*.json
+test.json
+coffre*.json
+export_anonymise.csv
+
+# Secrets / config locale
+.env
+*.env
+
+# Divers
+__pycache__/
+*.pyc
+.DS_Store
